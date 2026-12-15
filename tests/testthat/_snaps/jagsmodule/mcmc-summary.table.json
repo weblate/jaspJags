@@ -1,0 +1,110 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "2.5%": -2.1318985942154867,
+      "50%": 0.04002355009302036,
+      "97.5%": 1.753161535190979,
+      "Mean": 0.015031255744990677,
+      "SD": 1.0410046331243517,
+      "neff": 162,
+      "parameter": "mu",
+      "rhatCI": 1.2805340885552186,
+      "rhatPoint": 1.0877422409990813
+    },
+    {
+      "2.5%": 0.6144924367898887,
+      "50%": 0.6990248650068396,
+      "97.5%": 0.7776927169284233,
+      "Mean": 0.6967775566362379,
+      "SD": 0.04310416765538181,
+      "neff": 232,
+      "parameter": "theta",
+      "rhatCI": 1.2527654506028905,
+      "rhatPoint": 1.077395683493407
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Output based on 200 MCMC draws."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The multivariate potential scale reduction factor is estimated at 1.123."
+    }
+  ],
+  "name": "mainContainer_mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "parameter",
+        "title": "Parameter",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "overTitle": "Posterior",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "50%",
+        "overTitle": "Posterior",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "overTitle": "Posterior",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "2.5%",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "97.5%",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rhatPoint",
+        "overTitle": "Rhat",
+        "title": "Point est.",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rhatCI",
+        "overTitle": "Rhat",
+        "title": "Upper CI",
+        "type": "number"
+      },
+      {
+        "name": "neff",
+        "title": "Effective Sample Size",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "MCMC Summary"
+}

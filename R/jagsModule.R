@@ -962,7 +962,7 @@ JAGSInternal <- function(jaspResults, dataset, options, state = NULL) {
     levelsInData <- if (is.factor(overlayRawData[[splitVar]])) levels(droplevels(overlayRawData[[splitVar]])) else levels(factor(overlayRawData[[splitVar]]))
     if (length(levelsInData) < length(parameterOrder))
       return(gettextf("Warning. There are fewer levels in \"split by\" (%1$s has %2$d levels) than in the parameter or parameter subset (%3$d levels)",
-                      customPlotOpts[["dataSplit"]], length(levelsInData), length(parameterOrder)))
+                      jaspBase::decodeColNames(splitVar), length(levelsInData), length(parameterOrder)))
 
     levelsToKeep <- levelsInData[parameterOrder]
 

@@ -1,0 +1,198 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "2.5%": -0.7351153704738344,
+      "50%": -0.3370765872534459,
+      "97.5%": 0.052530765286203734,
+      "Mean": -0.3358298222216436,
+      "SD": 0.19858847545155586,
+      "neff": 6000,
+      "parameter": "mu[1]",
+      "rhatCI": 1.0002050742519566,
+      "rhatPoint": 1.000031119894941
+    },
+    {
+      "2.5%": -0.8121541416245346,
+      "50%": -0.38498228419180913,
+      "97.5%": 0.03421382551620744,
+      "Mean": -0.38515229155482045,
+      "SD": 0.21622805365664594,
+      "neff": 6143,
+      "parameter": "mu[2]",
+      "rhatCI": 1.0112935232357956,
+      "rhatPoint": 1.003226531892105
+    },
+    {
+      "2.5%": -0.3513008500075323,
+      "50%": 0.13360233551126138,
+      "97.5%": 0.6406601117945336,
+      "Mean": 0.1382833722826934,
+      "SD": 0.2516450584223323,
+      "neff": 5999,
+      "parameter": "mu[3]",
+      "rhatCI": 1.0020174537883757,
+      "rhatPoint": 1.0003006449322167
+    },
+    {
+      "2.5%": -0.8439738682696796,
+      "50%": -0.35125822733415446,
+      "97.5%": 0.1279337833904936,
+      "Mean": -0.35355092928813947,
+      "SD": 0.24535891884045533,
+      "neff": 5999,
+      "parameter": "mu[4]",
+      "rhatCI": 0.9996589982589219,
+      "rhatPoint": 0.9996171192947418
+    },
+    {
+      "2.5%": -0.6489088254573676,
+      "50%": -0.010933588078056148,
+      "97.5%": 0.612496638532025,
+      "Mean": -0.014250682766166343,
+      "SD": 0.31935025368557307,
+      "neff": 5845,
+      "parameter": "mu[5]",
+      "rhatCI": 1.0006593372956187,
+      "rhatPoint": 0.9999012047641371
+    },
+    {
+      "2.5%": 0.6438168279998823,
+      "50%": 1.3290548113000897,
+      "97.5%": 2.369623520123538,
+      "Mean": 1.3782305965809634,
+      "SD": 0.4442825870472747,
+      "neff": 5722,
+      "parameter": "tau[1]",
+      "rhatCI": 1.0074795945734871,
+      "rhatPoint": 1.0028637514918588
+    },
+    {
+      "2.5%": 0.590901296743124,
+      "50%": 1.2007725694345432,
+      "97.5%": 2.149729989707624,
+      "Mean": 1.2439984762622287,
+      "SD": 0.4021912404706819,
+      "neff": 5489,
+      "parameter": "tau[2]",
+      "rhatCI": 1.0058122070995208,
+      "rhatPoint": 1.00165847654655
+    },
+    {
+      "2.5%": 0.4056726941517479,
+      "50%": 0.8313619922011999,
+      "97.5%": 1.4906392845117622,
+      "Mean": 0.8653175294598322,
+      "SD": 0.2795313165298323,
+      "neff": 5482,
+      "parameter": "tau[3]",
+      "rhatCI": 1.0061074337482678,
+      "rhatPoint": 1.0018776668539044
+    },
+    {
+      "2.5%": 0.43248750747354786,
+      "50%": 0.8846590782646766,
+      "97.5%": 1.5961406082208873,
+      "Mean": 0.9216191008061936,
+      "SD": 0.30089603260060505,
+      "neff": 5758,
+      "parameter": "tau[4]",
+      "rhatCI": 1.0061747905182221,
+      "rhatPoint": 1.0026187855836453
+    },
+    {
+      "2.5%": 0.25451380314864713,
+      "50%": 0.5286820808607444,
+      "97.5%": 0.944728722126935,
+      "Mean": 0.5473417804780945,
+      "SD": 0.17509554054063614,
+      "neff": 5638,
+      "parameter": "tau[5]",
+      "rhatCI": 1.0036826893158448,
+      "rhatPoint": 1.0007910617467852
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Output based on 6000 MCMC draws."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The multivariate potential scale reduction factor is estimated at 1.007."
+    }
+  ],
+  "name": "mainContainer_mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "parameter",
+        "title": "Parameter",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "overTitle": "Posterior",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "50%",
+        "overTitle": "Posterior",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "overTitle": "Posterior",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "2.5%",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "97.5%",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rhatPoint",
+        "overTitle": "Rhat",
+        "title": "Point est.",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rhatCI",
+        "overTitle": "Rhat",
+        "title": "Upper CI",
+        "type": "number"
+      },
+      {
+        "name": "neff",
+        "title": "Effective Sample Size",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "MCMC Summary"
+}

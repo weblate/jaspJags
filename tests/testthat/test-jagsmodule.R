@@ -23,22 +23,14 @@ options$userData <- list(list(
   name = "R Code",
   values = c("70", "100")
 ))
-options$parameters <- c("\"theta\"", "\"mu\"")
-
-
 options(JASP_JAGS_UNITTEST_DATAFILE = "jags-test-model.rds")
 
 set.seed(1)
 results <- jaspTools::runAnalysis("JAGS", "debug.csv", options)
 
 test_that("MCMC summary table results match", {
-  table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_mainTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                      list(-2.13189859421549, 0.0400235500930204, 1.75316153519098, 0.0150312557449907,
-                           1.04100463312435, 162, "mu", 1.28053408855522,
-                           1.08774224099908, 0.614492436789889, 0.69902486500684, 0.777692716928423,
-                           0.696777556636238, 0.0431041676553818, 232, "theta",
-                           1.25276545060289, 1.07739568349341))
+  table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_mainTable"]]
+  jaspTools::expect_snapshot_table(table, "mcmc-summary")
 })
 
 test_that("autoCorPlot mu plot matches", {
@@ -92,6 +84,16 @@ test_that("tracePlot theta plot matches", {
 test_that("Bivariate Scatter Plot matches", {
   plotName <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_plotContainer"]][["collection"]][["mainContainer_plotContainer_bivariateScatterPlot"]][["data"]]
   testPlot <- results[["state"]][["figures"]][[plotName]][["obj"]]
+  # The hexagon grid depends on the axis limits. Check both orientations
+  # against the original chains independently of the rendered grid.
+  draws <- do.call(rbind, lapply(readRDS(testthat::test_path("jags-test-model.rds")), as.matrix))
+  for (panel in testPlot$subplots[c(5L, 7L)]) {
+    expect_identical(panel$data$x, unname(draws[, "theta"]))
+    expect_identical(panel$data$y, unname(draws[, "mu"]))
+    bins <- ggplot2::ggplot_build(panel)$data[[1L]]
+    expect_equal(sum(bins$count), nrow(draws))
+    expect_equal(bins$density, bins$count / nrow(draws))
+  }
   jaspTools::expect_equal_plots(testPlot, "bivariate-scatter-plot")
 })
 
@@ -233,9 +235,9 @@ test_that("MCMC summary table shows parameters with a dot in their name", {
   options$seed <- 1
 
   # sample with JAGS instead of reading the saved samples used by the tests above
-  jaspTools:::replaceFn("coda.samples", old.coda.samples, "rjags")
+  replaceJagsCodaSamples(old.coda.samples)
   results <- jaspTools::runAnalysis("JAGS", "debug.csv", options)
-  jaspTools:::replaceFn("coda.samples", new.coda.samples, "rjags")
+  replaceJagsCodaSamples(new.coda.samples)
 
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_mainTable"]][["data"]]
   expect_identical(vapply(table, `[[`, character(1L), "parameter"), c("pi.hat", "theta.x[1]", "theta.x[2]"))
@@ -276,9 +278,9 @@ test_that("MCMC summary table does not show a parameter whose name starts with t
   options$setSeed <- TRUE
   options$seed <- 1
 
-  jaspTools:::replaceFn("coda.samples", old.coda.samples, "rjags")
+  replaceJagsCodaSamples(old.coda.samples)
   results <- jaspTools::runAnalysis("JAGS", "debug.csv", options)
-  jaspTools:::replaceFn("coda.samples", new.coda.samples, "rjags")
+  replaceJagsCodaSamples(new.coda.samples)
 
   table <- results[["results"]][["mainContainer"]][["collection"]][["mainContainer_mainTable"]][["data"]]
   expect_identical(vapply(table, `[[`, character(1L), "parameter"), "pi")

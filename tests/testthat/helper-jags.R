@@ -9,4 +9,9 @@ new.coda.samples <- function(...) {
   return(readRDS(file.path(jagsTestDir, targetFile)))
 }
 
-jaspTools:::replaceFn("coda.samples", new.coda.samples, "rjags")
+replaceJagsCodaSamples <- function(fn) {
+  utils::assignInNamespace("coda.samples", fn, ns = "rjags")
+}
+
+testthat::local_mocked_bindings(coda.samples = new.coda.samples, .package = "rjags",
+                                .env = testthat::teardown_env())

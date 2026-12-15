@@ -1,0 +1,121 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "2.5%": 0.6903843347293371,
+      "50%": 0.8269054966778497,
+      "97.5%": 0.931278344041008,
+      "Mean": 0.8226451952998677,
+      "SD": 0.060194934959941236,
+      "neff": 924,
+      "parameter": "alpha",
+      "rhatCI": 1.0094496017737573,
+      "rhatPoint": 1.003404909883435
+    },
+    {
+      "2.5%": 0.391158088429516,
+      "50%": 0.5407723190568943,
+      "97.5%": 0.7325983569885064,
+      "Mean": 0.5443777148299452,
+      "SD": 0.08598627133831377,
+      "neff": 744,
+      "parameter": "phi",
+      "rhatCI": 1.0093009199761165,
+      "rhatPoint": 1.0038973606360568
+    },
+    {
+      "2.5%": 30.751559607961134,
+      "50%": 49.00118897954677,
+      "97.5%": 70.2860588136251,
+      "Mean": 49.391097527313654,
+      "SD": 9.987194234404953,
+      "neff": 1559,
+      "parameter": "tau",
+      "rhatCI": 1.004959468983057,
+      "rhatPoint": 1.0012691144702432
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Output based on 6000 MCMC draws."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "The multivariate potential scale reduction factor is estimated at 1.002."
+    }
+  ],
+  "name": "mainContainer_mainTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "parameter",
+        "title": "Parameter",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "Mean",
+        "overTitle": "Posterior",
+        "title": "Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "50%",
+        "overTitle": "Posterior",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "SD",
+        "overTitle": "Posterior",
+        "title": "SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "2.5%",
+        "overTitle": "95% Credible Interval",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "97.5%",
+        "overTitle": "95% Credible Interval",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rhatPoint",
+        "overTitle": "Rhat",
+        "title": "Point est.",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "rhatCI",
+        "overTitle": "Rhat",
+        "title": "Upper CI",
+        "type": "number"
+      },
+      {
+        "name": "neff",
+        "title": "Effective Sample Size",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "MCMC Summary"
+}
