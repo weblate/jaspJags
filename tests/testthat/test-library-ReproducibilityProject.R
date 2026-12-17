@@ -6,7 +6,7 @@ context("Library: ReproducibilityProject")
 test_that("JAGS (analysis 1) results match", {
 
   # Run the R syntax of analysis 1 of the JASP example file on the data of the file
-  jaspFile <- testthat::test_path("..", "..", "inst", "examples", "ReproducibilityProject.jasp")
+  jaspFile <- jaspTools::examplePath("ReproducibilityProject.jasp", source = "library")
   # As the other tests of the module, the MCMC samples are read from a file instead of being drawn by JAGS
   options(JASP_JAGS_UNITTEST_DATAFILE = "jags-test-model-ReproducibilityProject.rds")
   set.seed(1)
