@@ -1,0 +1,246 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: jaspJags 0.96.3.2\n"
+"POT-Creation-Date: 2026-12-26 03:42\n"
+"PO-Revision-Date: 2026-12-31 07:40+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jaspjags-r/"
+"sv/>\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
+
+msgid "The following names appeared both in the data set and in the user specified data:\n%s"
+msgstr ""
+"Följande namn förekommer både i datamängden och i de egna data:\n"
+"%s"
+
+msgid "Please specify which parameters to monitor!"
+msgstr "Ange vilka parametrar som ska följas!"
+
+msgid "Please specify which parameters to show output for!"
+msgstr "Ange vilka parametrar som resultat ska visas för!"
+
+msgid "MCMC Summary"
+msgstr "MCMC-sammanfattning"
+
+msgid "Summarizes the posterior samples of each parameter selected under 'Show results for these parameters': the posterior mean, median, and standard deviation, the 95%% credible interval, the R-hat statistic (point estimate and upper bound of its confidence interval) used to diagnose convergence of the MCMC chains, and the effective sample size."
+msgstr ""
+"Sammanfattar posteriordragningarna för varje parameter som valts under ”Visa "
+"resultat för dessa parametrar”: posteriormedelvärde, posteriormedian och "
+"standardavvikelse, 95 %% trovärdighetsintervall, R-hatt-måttet "
+"(punktskattning och övre konfidensgräns) för att diagnostisera MCMC-"
+"kedjornas konvergens samt effektiv stickprovsstorlek."
+
+msgid "Posterior"
+msgstr "Posterior"
+
+msgid "95%% Credible Interval"
+msgstr "95 %% trovärdighetsintervall"
+
+msgid "Rhat"
+msgstr "R-hatt"
+
+msgid "Parameter"
+msgstr "Parameter"
+
+msgid "Mean"
+msgstr "Medelvärde"
+
+msgid "Median"
+msgstr "Median"
+
+msgid "SD"
+msgstr "Standardavvikelse"
+
+msgid "Lower"
+msgstr "Nedre"
+
+msgid "Upper"
+msgstr "Övre"
+
+msgid "Point est."
+msgstr "Punktskattning"
+
+msgid "Upper CI"
+msgstr "Övre konfidensgräns"
+
+msgid "Effective Sample Size"
+msgstr "Effektiv stickprovsstorlek"
+
+msgid "Output based on %s MCMC draws."
+msgstr "Resultat baserade på %s MCMC-dragningar."
+
+msgid "No data was supplied, everything was sampled from the priors!"
+msgstr "Inga data angavs. Alla dragningar gjordes från priorfördelningarna!"
+
+msgid "Deviance cannot be computed without data."
+msgstr "Devians kan inte beräknas utan data."
+
+msgid "Failed to compute the Rhat statistic. This is expected if the model contains discrete parameters."
+msgstr ""
+"R-hatt-måttet kunde inte beräknas. Detta är väntat om modellen innehåller "
+"diskreta parametrar."
+
+msgid "The multivariate potential scale reduction factor is estimated at %.3f."
+msgstr "Den multivariata potentiella skalreduktionsfaktorn skattas till %.3f."
+
+msgid "The multivariate potential scale reduction factor could not be computed. This could indicate convergence issues, carefully examine the trace plots and r-hat estimates."
+msgstr ""
+"Den multivariata potentiella skalreduktionsfaktorn kunde inte beräknas. "
+"Detta kan tyda på konvergensproblem. Granska spårdiagrammen och R-hatt-"
+"skattningarna noggrant."
+
+msgid "Rhat statistic cannot be computed for only one chain. It is strongly recommoned to run more than one chain to assess MCMC convergence!"
+msgstr ""
+"R-hatt-måttet kan inte beräknas för en enda kedja. Det rekommenderas starkt "
+"att köra fler än en kedja för att bedöma MCMC-konvergensen!"
+
+msgid "Marginal Density"
+msgstr "Marginell täthet"
+
+msgid "Shows the marginal density of the posterior samples for each parameter selected under 'Show results for these parameters'. If 'Aggregate chains for densities and histograms' is checked then a single density line for each parameter is shown. Otherwise, different colors are used to represent the different chains."
+msgstr ""
+"Visar posteriordragningarnas marginella täthet för varje parameter som valts "
+"under ”Visa resultat för dessa parametrar”. Om ”Slå samman kedjor för "
+"tätheter och histogram” är markerat visas en täthetskurva per parameter. "
+"Annars används olika färger för att visa de olika kedjorna."
+
+msgid "Marginal Histogram"
+msgstr "Marginellt histogram"
+
+msgid "Shows the marginal histogram of the posterior samples for each parameter selected under 'Show results for these parameters'. If 'Aggregate chains for densities and histograms' is checked then a single histogram for each parameter is shown. Otherwise, different colors are used to represent the different chains."
+msgstr ""
+"Visar ett marginellt histogram över posteriordragningarna för varje "
+"parameter som valts under ”Visa resultat för dessa parametrar”. Om ”Slå "
+"samman kedjor för tätheter och histogram” är markerat visas ett histogram "
+"per parameter. Annars används olika färger för att visa de olika kedjorna."
+
+msgid "Trace Plots"
+msgstr "Spårdiagram"
+
+msgid "Shows a trace plot of the posterior samples for each parameter selected under 'Show results for these parameters'."
+msgstr ""
+"Visar ett spårdiagram över posteriordragningarna för varje parameter som "
+"valts under ”Visa resultat för dessa parametrar”."
+
+msgid "Autocorrelation Plots"
+msgstr "Autokorrelationsdiagram"
+
+msgid "Plots the autocorrelation of the posterior samples for each parameter selected under 'Show results for these parameters'."
+msgstr ""
+"Visar posteriordragningarnas autokorrelation för varje parameter som valts "
+"under ”Visa resultat för dessa parametrar”."
+
+msgid "Bivariate Scatter Plot"
+msgstr "Bivariat spridningsdiagram"
+
+msgid "Shows a matrix plot of all pairs of parameters. The diagonal plot entries show a density plot or histogram. The off-diagonal plot entries show a bivariate plot, either a hexagonal histogram or a contour plot."
+msgstr ""
+"Visar en diagrammatris för alla parameterpar. Diagonalcellerna visar ett "
+"täthetsdiagram eller histogram. Cellerna utanför diagonalen visar ett "
+"bivariat diagram, antingen ett hexagonalt histogram eller ett konturdiagram."
+
+msgid "Density"
+msgstr "Täthet"
+
+msgid "Chain"
+msgstr "Kedja"
+
+msgid "Counts"
+msgstr "Antal"
+
+msgid "Iteration"
+msgstr "Iteration"
+
+msgid "Autocorrelation"
+msgstr "Autokorrelation"
+
+msgid "Lag"
+msgstr "Lagg"
+
+msgid "At least two parameters need to be monitored and shown to make a bivariate scatter plot!"
+msgstr ""
+"Minst två parametrar måste följas och visas för att ett bivariat "
+"spridningsdiagram ska kunna skapas!"
+
+msgid "Custom output for %s"
+msgstr "Anpassade resultat för %s"
+
+msgid "The custom results of a tab of 'Customizable Inference' for its parameter."
+msgstr "Anpassade resultat för parametern på en flik under ”Anpassad inferens”."
+
+msgid "Warning. There are fewer levels in \"split by\" (%1$s has %2$d levels) than in the parameter or parameter subset (%3$d levels)"
+msgstr ""
+"Varning. Det finns färre nivåer i ”Dela upp efter” (%1$s har %2$d nivåer) än "
+"i parametern eller parameterns delmängd (%3$d nivåer)"
+
+msgid "Stacked density"
+msgstr "Staplade täthetskurvor"
+
+msgid "Shows the posterior density of each element of the parameter (subset) stacked on top of each other, ordered by the metric chosen in 'Order parameters by'. Optionally, an interval is shaded and data are superimposed."
+msgstr ""
+"Visar posteriortätheten för varje element i parametern (eller dess delmängd) "
+"med kurvorna staplade ovanpå varandra och sorterade efter måttet under ”"
+"Sortera parametrar efter”. Vid behov skuggas ett intervall och data läggs "
+"ovanpå."
+
+msgid "Inference for %s"
+msgstr "Inferens för %s"
+
+msgid "Shows the statistics and intervals selected under 'Estimation' for each element of the parameter (subset)."
+msgstr ""
+"Visar de mått och intervall som valts under ”Skattning” för varje element i "
+"parametern (eller dess delmängd)."
+
+msgid "Statistic"
+msgstr "Statistika"
+
+msgid "Mode"
+msgstr "Typvärde"
+
+msgid "%s%% Credible Interval"
+msgstr "%s %% trovärdighetsintervall"
+
+msgid "%s%% HDI"
+msgstr "%s %% HDI"
+
+msgid "%1$s%2$sIn addition:%3$s%4$s"
+msgstr "%1$s%2$sDessutom:%3$s%4$s"
+
+msgid "The model contains more '%1$s' than '%2$s' (%3$d vs %4$d)"
+msgstr "Modellen innehåller fler ”%1$s” än ”%2$s” (%3$d mot %4$d)"
+
+msgid "There was a problem loading JAGS, JAGS_HOME is: '%1$s'.\nPlease contact the JASP team for support.\nError was: %2$s."
+msgstr ""
+"Ett problem uppstod när JAGS skulle läsas in. JAGS_HOME är: ”%1$s”.\n"
+"Kontakta JASP-teamet för hjälp.\n"
+"Felet var: %2$s."
+
+msgid "Expected JAGS version 4.3.0 but found %s"
+msgstr "Förväntade JAGS-version 4.3.0 men hittade %s"
+
+msgid "Failed to export the samples because the directory to save them in does not exist."
+msgstr "Dragningarna kunde inte exporteras eftersom målkatalogen inte finns."
+
+msgid "Failed to export the samples because the following error occured: %s"
+msgstr "Dragningarna kunde inte exporteras eftersom följande fel inträffade: %s"
+
+msgid "The R code for %1$s crashed with error:\n%2$s"
+msgstr ""
+"R-koden för %1$s misslyckades med felet:\n"
+"%2$s"
+
+msgid "The result of %1$s R code should be numeric but it was of mode %2$s and class %3$s"
+msgstr ""
+"Resultatet av R-koden för %1$s ska vara numeriskt, men hade typen mode %2$s "
+"och klassen %3$s"
+
+msgid "The following error occured while loading the jags modules \"glm\" and \"dic\": %s."
+msgstr ""
+"Följande fel inträffade när JAGS-modulerna ”glm” och ”dic” skulle läsas in: "
+"%s."
